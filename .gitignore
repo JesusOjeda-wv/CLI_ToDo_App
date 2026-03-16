@@ -37,3 +37,18 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+#Secrets & config
+.env
+*.env
+application-local.properties
+application-secret.properties
+
+#credentials
+*.pem
+*.key
+*.p12
+*.jks
+
+#Intellij
+.idea/dependency-reduced-pom.xml
